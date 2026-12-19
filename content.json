@@ -1,0 +1,122 @@
+{
+  "theme": {
+    "bg": "#000000",
+    "panel": "#060a14",
+    "line": "#14213d",
+    "text": "#f4f7ff",
+    "ice": "#d6e4ff",
+    "muted": "#8d9bb8",
+    "blue": "#3d8bff"
+  },
+  "site": {
+    "title": "Marwan Ahmed – Software Engineer",
+    "description": "Portfolio of Marwan Ahmed, a software engineer working across the frontend and the backend.",
+    "footer": "© 2026 Marwan Ahmed"
+  },
+  "goatcounter": "marwan",
+  "photo": "",
+  "hero": {
+    "name": "Marwan Ahmed",
+    "role": "Software Engineer",
+    "lead": "I work across the frontend and the backend, and I design, build and test software from start to finish."
+  },
+  "contacts": [
+    {
+      "label": "Email me",
+      "type": "email",
+      "value": "mar555wanss@gmail.com"
+    },
+    {
+      "label": "WhatsApp",
+      "type": "whatsapp",
+      "value": "201119002131"
+    },
+    {
+      "label": "GitHub",
+      "type": "link",
+      "value": "https://github.com/mar555wanss-ship-it"
+    },
+    {
+      "label": "LinkedIn",
+      "type": "link",
+      "value": "https://www.linkedin.com/in/marwan-ahmed-493288363"
+    },
+    {
+      "label": "CV",
+      "type": "cv",
+      "value": ""
+    }
+  ],
+  "sections": {
+    "projects": "Projects",
+    "certificates": "Certificates",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "projects": [
+    {
+      "title": "Gym Website",
+      "desc": "A gym landing page with membership signup and contact forms.",
+      "tech": "HTML, CSS, JavaScript",
+      "url": "gym.html"
+    },
+    {
+      "title": "More on GitHub",
+      "desc": "Source code for the rest of my work.",
+      "tech": "GitHub",
+      "url": "https://github.com/mar555wanss-ship-it"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "",
+      "issuer": "",
+      "year": "",
+      "url": "",
+      "image": ""
+    }
+  ],
+  "skills": {
+    "languages": [
+      "C++",
+      "Python",
+      "Java",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "facts": [
+      {
+        "k": "Areas",
+        "v": "Frontend, backend and software design"
+      },
+      {
+        "k": "Engineering",
+        "v": "Data structures and algorithms, object-oriented design, REST APIs, databases, Git, testing and debugging"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I'm a software engineer who works across the frontend and the backend. I program in C++, Python, Java, JavaScript, HTML and CSS, and I care about clean design, testing, and code that's easy to maintain.",
+      "I'm a second-year Computer Science student at Future Academy, graduating in 2029. I'm looking for an internship or an entry-level software role, on-site, hybrid or remote, in any location."
+    ],
+    "facts": [
+      {
+        "k": "Education",
+        "v": "BSc Computer Science, Future Academy, expected 2029"
+      },
+      {
+        "k": "Spoken",
+        "v": "Arabic (native), English (good)"
+      }
+    ],
+    "focus": [
+      "Frontend",
+      "Backend",
+      "Software design"
+    ],
+    "openToWork": true
+  }
+}
